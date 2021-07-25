@@ -9,7 +9,7 @@ Layer customization on Google Maps SDK is not easy. I've done a lot of code work
 - Polyline Helper (`io.github.utsmannn:geolib-polyline`)
 - Marker View (`io.github.utsmannn:geolib-marker`)
 
-### [Location](/wiki/location)
+### [Location](wiki/location)
 With location library you can access current location, observer current location and get place or address of current and specified location (search).
 
 ### [Routes](/docs/artifacts/routes-lib)

@@ -83,7 +83,7 @@ val isRemoveSuccess = point.remove(nextGeometries)
 ### Stack Animation Mode
 This is animation type of polyline
 
-![](/img/polyline/polyline_animate.gif)
+![](https://utsmannn.github.io/geolib/assets/images/polyline_animate-f297f7857aa65fbe5b7f9298912954d6.gif)
 
 - Button 1: `StackAnimationMode.BlockStackAnimation` (this default configuration)
 - Button 2: `StackAnimationMode.WaitStackEndAnimation`
@@ -92,7 +92,7 @@ This is animation type of polyline
 ### Polyline draw mode
 This library able to customize polyline draw mode
 
-![](/img/polyline/draw_polyline.gif)
+![](https://utsmannn.github.io/geolib/assets/images/draw_polyline-47f454cfafdbc9eccab394b997d4a00a.gif)
 
 - Button 1: `PolylineDrawMode.Normal` (this default configuration)
 - Button 2: `PolylineDrawMode.Curved`
